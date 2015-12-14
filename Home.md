@@ -6,18 +6,18 @@ Welcome to the official Coyne Server Edition wiki! On the wiki, you will be able
 
 ## General
 
-Installation 
-Plugin Installation 
-Plugin Support 
-Custom Plugin Support
-Commands 
+* Installation 
+* Plugin Installation 
+* Plugin Support 
+* Custom Plugin Support
+* Commands 
 
 ## Advanced 
 
-Editing / Compilation Prerequisites  
-Compilation 
-Editing Source 
-Contributing 
+* Editing / Compilation Prerequisites  
+* Compilation 
+* Editing Source 
+* Contributing 
 
 ## Other
 
